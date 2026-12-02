@@ -8,7 +8,7 @@ vi.mock('@supabase/supabase-js', () => ({
   createClient: createClientMock,
 }));
 
-import { handlePersistenceServerRequest, PersistenceRequestError } from '../src/services/verify/server/persistenceServerHandler.js';
+import { handlePersistenceServerRequest } from '../src/services/verify/server/persistenceServerHandler.js';
 import { computeHash } from '../src/services/verify/documentNormalizer.js';
 
 const USER_ID = 'b512de9b-3bcb-4260-8ff9-7f59bd0efa5d';
